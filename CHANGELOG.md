@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.32
+
+- **Read aloud in every balloon.** A guided step's balloon has **🔊 Read aloud** next to Pros & cons and Tour from here, and a review step's balloon has **Read aloud** once the step is explained. Like a tour's, it reads the step with your chosen voice, including the natural one. Click it again, or **Stop reading** in the status bar, to stop. Moving to another step stops it too.
+
 ## 1.0.31
 
 - **A natural voice for Read aloud.** Run **Guide: Download the Natural Voice** once (about 445 MB) and Read aloud reads tour steps in a natural-sounding voice instead of your computer's own.
