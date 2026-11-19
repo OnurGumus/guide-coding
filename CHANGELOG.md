@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.33
+
+- **Confirmations against misclicks.** These now ask before they act, and Cancel changes nothing:
+  - **Apply & check remaining steps**
+  - **Delete** on a step, a milestone or an epic task in the plan
+  - **Delete** on a tour note or a review comment
+
 ## 1.0.32
 
 - **Read aloud in every balloon.** A guided step's balloon has **🔊 Read aloud** next to Pros & cons and Tour from here, and a review step's balloon has **Read aloud** once the step is explained. Like a tour's, it reads the step with your chosen voice, including the natural one. Click it again, or **Stop reading** in the status bar, to stop. Moving to another step stops it too.
