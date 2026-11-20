@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.34
+
+- **Each step shows where it fits.** Under the why, a **🧩 Where it fits** line shows the chain this step's code belongs to, with ★ on the piece you type and the step that supplies each other link, e.g. `handleSubmit` (step 7) → ★ `validate` → `Errors.render` (step 5). A function you write before its caller now says who will call it and in which step. A type or test step says what uses it.
+- **A milestone brief's diagram looks like a tour's.** It's drawn in colour, one per participant, on a card that reads the same in a light or dark theme. It can show the path that fails (alt/else, opt), a repeat (loop), calls that write to storage, and a note on a call that needs one. A brief written before this version keeps its old diagram.
+
 ## 1.0.33
 
 - **Confirmations against misclicks.** These now ask before they act, and Cancel changes nothing:
