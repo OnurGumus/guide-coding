@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.35
+
+- **🎓 A quiz on the change you're reviewing.** Choose **Quiz me** in a review step's balloon or the Review view's title bar, and the model asks you 3 to 5 questions across the whole review, each about one line: what it does, why it's written that way, or what trade-off it makes. Each question opens its step with the line selected. Answer in the balloon, and the model says what holds before what's missing (✓ holds, ◐ partly, ○ not yet). Answer again, push back or ask for the answer: it's a conversation, not a test, and there's no score. **Next question** moves on whenever you like, **End quiz** stops, and the finished quiz lists the questions with links back to each. Nothing is asked unless you ask for it.
+- **Read aloud reads the newest answer.** Once you've asked about a step, its link becomes **Read answer** and reads the model's newest answer, so a long conversation doesn't mean listening to the step again. Before any question it's **Read step**, as before. Clicking Read aloud on another text now switches to it.
+- **Read part of a brief aloud.** Select text in the Task panel, right-click, and choose **Read Selection Aloud**.
+- **⤢ Open full size** under a brief's diagram opens it in your browser, where a wide one fits.
+
 ## 1.0.34
 
 - **Each step shows where it fits.** Under the why, a **🧩 Where it fits** line shows the chain this step's code belongs to, with ★ on the piece you type and the step that supplies each other link, e.g. `handleSubmit` (step 7) → ★ `validate` → `Errors.render` (step 5). A function you write before its caller now says who will call it and in which step. A type or test step says what uses it.
