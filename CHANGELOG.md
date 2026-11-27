@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.36
+
+- **Balloons draw.** When something is easier to see than to read, such as a flow through a few functions, the shape of some data, or a before and after, the model now draws a small picture in plain text under its explanation. It does this in answers to your questions in every balloon, under each tour and review step, and under a guided step that connects parts. The words still explain; the picture shows what they say. Read aloud says "a sketch" instead of reading the drawing out.
+
 ## 1.0.35
 
 - **🎓 A quiz on the change you're reviewing.** Choose **Quiz me** in a review step's balloon or the Review view's title bar, and the model asks you 3 to 5 questions across the whole review, each about one line: what it does, why it's written that way, or what trade-off it makes. Each question opens its step with the line selected. Answer in the balloon, and the model says what holds before what's missing (✓ holds, ◐ partly, ○ not yet). Answer again, push back or ask for the answer: it's a conversation, not a test, and there's no score. **Next question** moves on whenever you like, **End quiz** stops, and the finished quiz lists the questions with links back to each. Nothing is asked unless you ask for it.
