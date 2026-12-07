@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.37
+
+- **Briefs now read Problem, Solution, Design, Pseudo code.** A task's overview and each milestone's design brief start with the problem it solves, in plain words, then the solution. **Design** groups the interfaces, the diagram and the trade-offs. **Pseudo code** sketches the core logic in your project's language, with `...` where a step decides the details, so you see how it works before you write it. In the overview, the sketch shows the whole flow, with a comment naming the milestone behind each part. The epic brief, and briefs written before this version, look as they did.
+
 ## 1.0.36
 
 - **Balloons draw.** When something is easier to see than to read, such as a flow through a few functions, the shape of some data, or a before and after, the model now draws a small picture in plain text under its explanation. It does this in answers to your questions in every balloon, under each tour and review step, and under a guided step that connects parts. The words still explain; the picture shows what they say. Read aloud says "a sketch" instead of reading the drawing out.
