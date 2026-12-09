@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.39
+
+- **A new F# or C# file goes in the project file first.** When a new file has to be listed in an .fsproj (or a .csproj that lists its files), the plan now adds that entry in the step just before the one where you write the file, so the editor knows the file and IntelliSense works from its first line. A .csproj that picks up its .cs files on its own gets no such step.
+- **Hint shows what a new file opens.** For a step that creates a file, the hint now lists the namespaces and modules the file opens above its shape, as it already did for a change to an existing file.
+
 ## 1.0.38
 
 - **The task overview shows its main flows.** Under **Design**, after the grid, the overview now draws the finished task's one to three main paths as sequence diagrams, the most used first. Each arrow names the milestone that builds it, so you can see which milestone delivers which part of the path. Each diagram has its own **⤢ Open full size**. Overviews written before this version have none.
