@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.38
+
+- **The task overview shows its main flows.** Under **Design**, after the grid, the overview now draws the finished task's one to three main paths as sequence diagrams, the most used first. Each arrow names the milestone that builds it, so you can see which milestone delivers which part of the path. Each diagram has its own **⤢ Open full size**. Overviews written before this version have none.
+
 ## 1.0.37
 
 - **Briefs now read Problem, Solution, Design, Pseudo code.** A task's overview and each milestone's design brief start with the problem it solves, in plain words, then the solution. **Design** groups the interfaces, the diagram and the trade-offs. **Pseudo code** sketches the core logic in your project's language, with `...` where a step decides the details, so you see how it works before you write it. In the overview, the sketch shows the whole flow, with a comment naming the milestone behind each part. The epic brief, and briefs written before this version, look as they did.
