@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.41
+
+- **A new file's hint starts where the file does.** For a step that creates a file, the hint now shows the top of the new file above its shape: the module or namespace it declares (a C# `namespace`, a `package`) and the namespaces and modules it opens, in the order they appear in the code.
+
 ## 1.0.40
 
 - **The × to close a part of the step's balloon no longer goes missing.** After **Hint**, **Show code** or a new answer, the new part sometimes came without its ×. It now always has one.
