@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.40
+
+- **The × to close a part of the step's balloon no longer goes missing.** After **Hint**, **Show code** or a new answer, the new part sometimes came without its ×. It now always has one.
+
 ## 1.0.39
 
 - **A new F# or C# file goes in the project file first.** When a new file has to be listed in an .fsproj (or a .csproj that lists its files), the plan now adds that entry in the step just before the one where you write the file, so the editor knows the file and IntelliSense works from its first line. A .csproj that picks up its .cs files on its own gets no such step.
