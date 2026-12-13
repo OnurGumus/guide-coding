@@ -93,7 +93,7 @@ Paste the service's key when asked; it is stored in your keychain and sent only 
 
 1. Open a folder, then choose **Start a task** in the Guide Coding view and say what you want to build.
 2. The model reads your code (read-only) and proposes a plan. For a bigger goal, the plan is split into **milestones**, each a slice that runs and shows something. The next milestone is planned only once you reach it, from the code as it is by then. With several milestones, a **task overview** comes first: what using the finished result looks like, a grid of which milestone builds or changes each part, and what works when each milestone ends. Ask about it or change it, then **✓ Start milestone 1**. Every brief, from the epic's down to each milestone's, states its **behaviour** as Gherkin Features and Rules (no Scenarios): the epic names the major capabilities, the task overview gives their key rules, and each milestone the rules it makes true. A wide diagram seldom fits the panel: **⤢ Open full size**, under it, opens it in your browser. To hear part of a brief, select it, right-click, and choose **Read Selection Aloud**.
-3. The current step appears in the editor. **Type it yourself**, then choose **Check my work**: the model reviews what you changed.
+3. The current step appears in the editor. Write the change and choose **Check my work** for a review. On routine edits, **Apply & check** can do both for this step.
 4. Stuck? Go one level further at a time:
    - **Hint**: the shape of the code
    - **Ask**: ask the model about the step, in the step's own balloon
@@ -113,10 +113,18 @@ To look back, click a finished task in the Plan view: its discussion, briefs, st
 
 ### Learn or Control
 
-- **Learn** (the default) explains first: why the step is needed, how it works, where it goes.
+- **Learn** (the default) follows a concrete example from the first use of a feature through to its result. The code stays hidden until you ask for it.
 - **Control** is terse and shows the code at once, for when you know the ground and want the model out of your way.
 
 Switch any time from the Guide Coding view's title bar, or with the `guide.mode` setting.
+
+### How Learn plans a change
+
+Suppose someone signs up with a blank email and a short password. Should they see both errors at once? If so, the guide can start with a test that expects both messages. That decision shapes what the form handler does with the result. Each validation rule then has a clear purpose. At the checkpoint you can try the same signup and see what happens.
+
+The guide plans the minimum declarations needed to compile that first use, then builds out the working path and its failure cases. Small tasks can take just one or two edits.
+
+For work that follows an earlier decision, such as registering a file, the model can suggest **Routine edit**. Choose **Preview** to inspect the diff, **Apply & check** to apply just this step and send it for review, or write it yourself. A passing check advances to the next step. The suggestion alone never edits a file.
 
 ### F# projects
 

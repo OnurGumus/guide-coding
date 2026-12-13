@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.42
+
+- **Learn starts with how you’ll use the code.** The guide brings a caller or a failing test into the plan early, then builds out the helpers and failure cases. Follow one example from the design brief to the checkpoint to see how each decision affects the result. Small tasks can take just one or two edits.
+- **A shortcut for routine edits.** When an edit follows a decision you’ve already made, such as registering a new file, the guide can offer **Preview** and **Apply & check** up front. Apply & check handles just that step. You can still write it yourself.
+
 ## 1.0.41
 
 - **A new file's hint starts where the file does.** For a step that creates a file, the hint now shows the top of the new file above its shape: the module or namespace it declares (a C# `namespace`, a `package`) and the namespaces and modules it opens, in the order they appear in the code.
